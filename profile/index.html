@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Componentes em Bootstrap</title>
+</head>
+<body class="d-flex flex-column min-vh-100 bg-light">
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio.html">Portfólio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                </ul>
+
+
+                <ul class="navbar-nav">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link position-relative" href="#" role="button" data-bs-toggle="dropdown">
+                            Notificações
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                99+
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Mensagem 1</a></li>
+                            <li><a class="dropdown-item" href="#">Mensagem 2</a></li>
+                            <li><a class="dropdown-item" href="#">Mensagem 3</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container my-5">
+        <div class="row">
+           
+            <div class="col-md-4 col-lg-3 mb-4">
+                <div class="card text-center p-2 shadow-sm">
+                    <div class="pt-4">
+                        <img src="perfilbt.png" class="card-img-top rounded-circle mx-auto" alt="Perfil" style="width: 150px; height: 150px; object-fit: cover;">
+                    </div>  
+                    <div class="card-body px-3 py-4">
+                        <h5 class="card-title fs-4 fw-bold mb-2">Yuri Rafael</h5>
+                        <p class="card-text text-muted mb-3 fs-6">Desenvolvedor Front-End focado em criar soluções web modernas e responsivas.</p>
+                        <p class="card-text fs-6 border-top pt-3 text-secondary">Sobre mim: Viciado em tecnologia, design limpo e architecture de software eficiente.</p>
+                        <a href="portfolio.html" class="btn btn-primary w-100 mt-2">Ver Portfólio</a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-8 col-lg-9">
+                <div class="accordion shadow-sm" id="accordionPortfolio">
+                   
+                    <div class="accordion-item border-0 mb-2 rounded">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button fs-4 fw-bold text-dark bg-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSobre" aria-expanded="true">
+                                Sobre Mim
+                            </button>
+                        </h2>
+                        <div id="collapseSobre" class="accordion-collapse collapse show">
+                            <div class="accordion-body p-4 text-dark">
+                                <p class="fs-5 lh-base m-0">Sou apaixonado por tecnologia, inovação e pelo impacto que o software tem na vida das pessoas. Encaro cada desafio com um olhar analítico e focado em aprendizado contínuo. No dia a dia, prezo pela simplicidade, pelo respeito e pela construção de conexões verdadeiras. Mais do que criar códigos eficientes, busco evoluir constantemente, aplicando minha energia em projetos que façam a diferença e em trocas que agreguem valor a todos ao meu redor.</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item border-0 mb-2 rounded">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fs-4 fw-bold text-dark bg-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapseExperiencia">
+                                Experiência Profissional
+                            </button>
+                        </h2>
+                        <div id="collapseExperiencia" class="accordion-collapse collapse">
+                            <div class="accordion-body p-4">
+                                <h2 class="fs-5 fw-semibold mb-1 text-primary">Desenvolvedor Web Sênior</h2>
+                                <p class="fs-5 text-dark mb-0">Atuação na criação e otimização de interfaces responsivas e aplicações mobile escaláveis utilizando ecossistemas modernos (JavaScript, React Native, Bootstrap). Foco em performance, arquitetura de software eficiente e entregas contínuas baseadas em metodologias ágeis.</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item border-0 mb-2 rounded">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fs-4 fw-bold text-dark bg-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapseHabilidades">
+                                Habilidades
+                            </button>
+                        </h2>
+                        <div id="collapseHabilidades" class="accordion-collapse collapse">
+                            <div class="accordion-body p-4">
+                                <h3 class="fs-5 fw-semibold mb-2 text-primary">Hard Skills</h3>
+                                <div class="mb-4">
+                                    <span class="badge rounded-pill bg-warning text-dark fs-6 m-1">JavaScript</span>
+                                    <span class="badge rounded-pill bg-primary fs-6 m-1">React Native</span>
+                                    <span class="badge rounded-pill bg-success fs-6 m-1">Bootstrap</span>
+                                    <span class="badge rounded-pill bg-info fs-6 m-1">SQL</span>
+                                </div>
+                                <h3 class="fs-5 fw-semibold mb-2 text-primary">Soft Skills</h3>
+                                <div>
+                                    <span class="badge rounded-pill bg-light text-dark border fs-6 m-1">Criatividade</span>
+                                    <span class="badge rounded-pill bg-light text-dark border fs-6 m-1">Comunicação</span>
+                                    <span class="badge rounded-pill bg-light text-dark border fs-6 m-1">Trabalho em Equipe</span>
+                                    <span class="badge rounded-pill bg-light text-dark border fs-6 m-1">Escuta Ativa</span>
+                                    <span class="badge rounded-pill bg-light text-dark border fs-6 m-1">Persistência</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="accordion-item border-0 mb-2 rounded">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed fs-4 fw-bold text-dark bg-white rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFormacao">
+                                Formação Acadêmica
+                            </button>
+                        </h2>
+                        <div id="collapseFormacao" class="accordion-collapse collapse">
+                            <div class="accordion-body p-4">
+                               
+                                <div class="mb-4">
+                                    <h2 class="fs-5 fw-bold mb-1 text-primary">Tecnologia da Informação</h2>
+                                    <p class="fs-6 text-dark mb-0">Curso técnico com aprendizado em engenharia de software, gestão de banco de dados, frontend e backend.</p>
+                                </div>
+                               
+                                <div class="border-top pt-4">
+                                    <h3 class="fs-5 fw-bold text-dark mb-1">Cursos de Aperfeiçoamento Profissional</h3>
+                                    <p class="text-muted small mb-3">Emitidos por SENAI - Serviço Nacional de Aprendizagem Industrial</p>
+                                   
+                                    <div class="row g-3">
+                                        <div class="col-12">
+                                            <div class="card border border-light-subtle bg-white p-3 shadow-sm">
+                                                <h6 class="fw-bold text-primary mb-2"><i class="bi bi-cpu-fill me-2"></i>Inteligência Artificial & Segurança Digital</h6>
+                                                <ul class="list-group list-group-flush mb-0">
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">FLUÊNCIA - FUNDAMENTOS DA INTELIGÊNCIA ARTIFICIAL</span>
+                                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill">Tecnologia Emergente</span>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">Ética na Inteligência Artificial</span>
+                                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill">Compliance & Ética</span>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">Por dentro da Segurança Cibernética</span>
+                                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle rounded-pill">Defesa Digital</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-12">
+                                            <div class="card border border-light-subtle bg-white p-3 shadow-sm">
+                                                <h6 class="fw-bold text-success mb-2"><i class="bi bi-sliders2-vertical me-2"></i>Produtividade & Sustentabilidade Industrial</h6>
+                                                <ul class="list-group list-group-flush mb-0">
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">Excel Básico</span>
+                                                        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill">Ferramenta Corporativa</span>
+                                                    </li>
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">Desvendando a Descarbonização</span>
+                                                        <span class="badge bg-success-subtle text-success border border-success-subtle rounded-pill">Sustentabilidade (ESG)</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+
+                                        <div class="col-12">
+                                            <div class="card border border-light-subtle bg-white p-3 shadow-sm">
+                                                <h6 class="fw-bold text-dark mb-2"><i class="bi bi-shield-fill-check me-2"></i>Normas Regulamentadoras</h6>
+                                                <ul class="list-group list-group-flush mb-0">
+                                                    <li class="list-group-item bg-transparent px-0 py-2 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                                        <span class="text-secondary-emphasis fw-medium">Competência Transversal - Segurança no Trabalho</span>
+                                                        <span class="badge bg-dark-subtle text-dark border border-dark-subtle rounded-pill">Prevenção & Saúde</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="bg-dark text-white pt-5 pb-4 mt-auto border-top border-secondary">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-md-5 text-center text-md-start">
+                    <h5 class="fs-5 mb-2 fw-bold text-primary">Informações de Contato</h5>
+                    <p class="fs-6 mb-0 text-light opacity-75">
+                        <i class="bi bi-envelope-fill me-2 text-primary"></i>yuri.r.barbosa@aluno.senai.br
+                    </p>
+                    <p class="fs-6 mb-0 text-light opacity-75">
+                        <i class="bi bi-telephone-fill me-2 text-primary"></i>(14) 99698-1294
+                    </p>
+                </div>
+
+
+                <div class="col-md-3 text-center">
+                    <h5 class="fs-5 mb-3 fw-bold text-primary">Redes Sociais</h5>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="https://github.com/" target="_blank" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#24292e'; this.style.borderColor='#24292e'" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#f8f9fa'">
+                            <i class="bi bi-github fs-5"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/" target="_blank" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#0a66c2'; this.style.borderColor='#0a66c2'" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#f8f9fa'">
+                            <i class="bi bi-linkedin fs-5"></i>
+                        </a>
+                        <a href="https://instagram.com/faelyz_" target="_blank" class="btn btn-outline-light rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#e1306c'; this.style.borderColor='#e1306c'" onmouseout="this.style.backgroundColor='transparent'; this.style.borderColor='#f8f9fa'">
+                            <i class="bi bi-instagram fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+
+                <div class="col-md-4 text-center text-md-end">
+                    <p class="fs-6 mb-0 text-light opacity-50">&copy; 2026 Yuri R. Barbosa.</p>
+                    <p class="small text-light opacity-50">Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="bootstrap.bundle.js"></script>
+</body>
+</html>
